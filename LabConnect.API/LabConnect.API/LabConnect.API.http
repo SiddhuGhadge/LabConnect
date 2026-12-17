@@ -1,0 +1,6 @@
+@LabConnect.API_HostAddress = http://localhost:5010
+
+GET {{LabConnect.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
